@@ -1,30 +1,43 @@
-### IntelliJ IDEA ###
-out/
-!**/src/main/**/out/
-!**/src/test/**/out/
-.kotlin
+# IntelliJ IDEA
 
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-bin/
-!**/src/main/**/bin/
-!**/src/test/**/bin/
+.idea/
+*.iml
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# Build output
 
-### VS Code ###
-.vscode/
+/out/
+build/
 
-### Mac OS ###
+# Logs
+
+*.log
+
+# OS files
+
 .DS_Store
+Thumbs.db
+
+# Java compiled files
+
+*.class
+
+# Temporary files
+
+*.tmp
+*.swp
+
+# JUnit / test reports (optional)
+
+test-output/
+
+# Maven (in case you add later)
+
+target/
+
+# Gradle (in case you add later)
+
+.gradle/
+
+# Environment files
+
+.env
